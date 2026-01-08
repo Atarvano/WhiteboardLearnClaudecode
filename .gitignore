@@ -25,3 +25,8 @@ tsconfig.tsbuildinfo
 .env
 .env.local
 .env.*.local
+
+# Claude/Serena config (local dev tools)
+.claude/
+.serena/
+.mcp.json
