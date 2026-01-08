@@ -66,6 +66,8 @@ export interface WhiteboardState {
   tool: Tool;
   color: string;
   strokeWidth: number;
+  past?: WhiteboardElement[][];
+  future?: WhiteboardElement[][];
 }
 
 export type WhiteboardAction =
@@ -77,4 +79,6 @@ export type WhiteboardAction =
   | { type: 'SET_STROKE_WIDTH'; width: number }
   | { type: 'SET_SELECTED'; id: string | null }
   | { type: 'CLEAR_CANVAS' }
-  | { type: 'LOAD_STATE'; state: WhiteboardState };
+  | { type: 'LOAD_STATE'; state: WhiteboardState }
+  | { type: 'UNDO' }
+  | { type: 'REDO' };
