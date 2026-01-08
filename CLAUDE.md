@@ -110,3 +110,25 @@ Ikuti prinsip desain iOS untuk konsistensi visual:
   - type: feat, fix, docs, style, refactor, test, chore
   - scope: bagian aplikasi yang terpengaruh (misal: Canvas, Toolbar)
   - subject: deskripsi singkat perubahan
+
+## Keyboard Shortcuts
+
+Supports comprehensive keyboard shortcuts for productivity:
+
+| Category | Shortcut | Action |
+|----------|----------|--------|
+| **Tools** | V | Select Tool |
+| | P | Pen Tool |
+| | R | Rectangle Tool |
+| | C | Circle Tool |
+| | T | Text Tool |
+| **Edit** | Ctrl/Cmd + Z | Undo |
+| | Ctrl/Cmd + Y (or Shift+Z) | Redo |
+| | Ctrl/Cmd + C | Copy |
+| | Ctrl/Cmd + V | Paste |
+| | Ctrl/Cmd + D | Duplicate |
+| | Del / Backspace | Delete |
+| **View** | Ctrl + | Zoom In |
+| | Ctrl - | Zoom Out |
+| | Ctrl 0 | Reset Zoom |
+| | ? | Show Shortcuts Overlay |
